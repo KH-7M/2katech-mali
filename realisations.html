@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr-ML">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- META SEO - PAGE RÉALISATIONS -->
+    <meta name="description" content="Portfolio 2katech Mali : Découvrez nos projets réalisés - applications mobiles, sites web et solutions digitales pour entreprises maliennes et africaines.">
+    <meta name="keywords" content="portfolio développeur Mali, projets applications mobiles, réalisations sites web Bamako, références clients Mali, études de cas développement">
+    <meta name="author" content="2katech">
+    
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph - RÉALISATIONS -->
+    <meta property="og:title" content="Nos Réalisations - Portfolio 2katech Mali">
+    <meta property="og:description" content="Explorez notre portfolio : applications mobiles innovantes, sites web modernes et solutions digitales réalisés pour nos clients au Mali.">
+    <meta property="og:image" content="https://www.2katech.com/images/portfolio-og.jpg">
+    <meta property="og:url" content="https://www.2katech.com/realisations">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_ML">
+    <meta property="og:site_name" content="2katech">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portfolio - 2katech Mali">
+    <meta name="twitter:description" content="Nos projets d'applications et sites web réalisés au Mali">
+    <meta name="twitter:image" content="https://www.2katech.com/images/portfolio-twitter.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.2katech.ml/realisations">
+    
+    <!-- Breadcrumb structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.2katech.com"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Réalisations",
+                "item": "https://www.2katech.ml/realisations"
+            }
+        ]
+    }
+    </script>
+    
+    <!-- Portfolio/CreativeWork Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Portfolio 2katech Mali",
+        "description": "Collection de nos réalisations en développement web et mobile",
+        "url": "https://www.2katech.com/realisations",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "CreativeWork",
+                    "name": "Application Mobile E-commerce",
+                    "description": "Application de vente en ligne pour client malien",
+                    "creator": {
+                        "@type": "Organization",
+                        "name": "2katech Mali"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+    <title>Nos Réalisations | Création de sites web et applications mobiles au Mali - 2katech Mali</title>
+
+    <!-- CSS -->
+    <link rel="preload" href="css/main.css" as="style">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.png" alt="2KA Tech Logo">
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="realisations.html" class="active">Réalisations</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="contact.php" class="btn-contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+<section class="services-hero">
+    <div class="container">
+        <div class="services-hero-content">
+            <h1 class="fade-in">Nos Réalisations Parlent Pour Nous</h1>
+            <p class="fade-in-delay">
+                Découvrez comment nous transformons les idées en applications performantes 
+                qui génèrent des résultats concrets pour nos clients
+            </p>
+            
+            <div class="hero-stats fade-in-delay-2">
+                <div class="hero-stat">
+                    <span class="stat-value">15+</span>
+                    <span class="stat-label">Solutions innovantes</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-value">100%</span>
+                    <span class="stat-label">Livrés dans les délais</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-value">10+</span>
+                    <span class="stat-label">Secteurs d'activité</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="portfolio">
+            <div class="container">
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="mobile">Applications Mobiles</button>
+                    <button class="filter-btn" data-filter="web">Sites Web</button>
+                    <button class="filter-btn" data-filter="custom">Solutions Sur Mesure</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image img-ecommerce">
+                            <div class="portfolio-overlay">
+                                <h3>Application E-commerce</h3>
+                                <p>Application mobile pour une boutique en ligne</p>
+                                <span class="portfolio-tag">iOS & Android</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image img-doumari">
+                            <div class="portfolio-overlay">
+                                <h3>Site Web Doumari</h3>
+                                <p>Site web vitrine pour l'entreprise Doumari</p>
+                                <span class="portfolio-tag">Site Web</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image img-brain">
+                            <div class="portfolio-overlay">
+                                <h3>App brain</h3>
+                                <p>Application de gestion commerciale</p>
+                                <span class="portfolio-tag">Cross platform</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom">
+                        <div class="portfolio-image img-gestion">
+                            <div class="portfolio-overlay">
+                                <h3>Système de Gestion</h3>
+                                <p>ERP personnalisé pour PME</p>
+                                <span class="portfolio-tag">Web App</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image img-elearning">
+                            <div class="portfolio-overlay">
+                                <h3>Portail E-learning</h3>
+                                <p>Plateforme de formation en ligne</p>
+                                <span class="portfolio-tag">Site Web</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image img-bancaire">
+                            <div class="portfolio-overlay">
+                                <h3>App gestion</h3>
+                                <p>Application de mobile banking</p>
+                                <span class="portfolio-tag">Flutter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">Ce que disent nos clients</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"2KA Tech a développé notre application mobile avec professionnalisme. Le résultat dépasse nos attentes et nos clients adorent l'interface."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Amadou Diallo</strong>
+                            <span>PDG, ShopMali</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Une équipe réactive et compétente. Notre site web est exactement ce que nous voulions. Merci pour votre excellent travail!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Fatoumata Touré</strong>
+                            <span>Directrice, EduMali</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Le système de gestion développé par 2KA Tech a transformé notre façon de travailler. Gain de temps et efficacité au rendez-vous."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Moussa Konaté</strong>
+                            <span>Gérant, LogiTrans</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Le système de gestion développé par 2KA Tech a transformé notre façon de travailler. Gain de temps et efficacité au rendez-vous."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Ibrahim Maiga</strong>
+                            <span>PDG, Doumari sarl</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>Votre projet sera notre prochaine réussite</h2>
+                <p>Contactez-nous pour discuter de vos besoins</p>
+                <a href="contact.php" class="btn btn-primary">Démarrer un projet</a>
+            </div>
+        </section>
+    </main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <!-- Colonne 1: Logo et description -->
+            <div class="footer-column">
+                <img src="assets/2KATECH.png" alt="2KA Tech Logo" class="footer-logo">
+                <p>Votre agence digitale à Bamako pour la création d'applications mobiles et sites web professionnels.</p>
+            </div>
+            
+            <!-- Colonne 2: Navigation -->
+            <div class="footer-column">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 3: Contact -->
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Bamako, Mali</li>
+                    <li><i class="fas fa-envelope"></i> contact@2katech.com</li>
+                    <li><i class="fas fa-phone"></i> +223 72 98 47 53</li>
+                    <li><i class="fas fa-clock"></i> Lun-Ven: 8h-18h</li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 4: Réseaux sociaux -->
+            <div class="footer-column">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/14TM9mgrqyQ/" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/service/page/0541253412188a5315/" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@kaahdev223?_r=1&_t=ZM-92sgNpz6lIW" class="social-link" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.instagram.com/2katech?igsh=eTZsZHh0eWRjdmZ4" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 2KA Tech. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

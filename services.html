@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="fr-ML">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- META SEO - PAGE SERVICES -->
+    <meta name="description" content="Services de développement 2katech Mali : Applications mobiles Android/iOS, sites web, e-commerce, logiciels sur mesure. Devis gratuit à Bamako.">
+    <meta name="keywords" content="services développement web Mali, création application mobile Bamako, site e-commerce Mali, logiciel sur mesure, API, maintenance informatique">
+    <meta name="author" content="2katech">
+    
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph - SERVICES -->
+    <meta property="og:title" content="Nos Services - 2katech Mali | Développement Web & Mobile">
+    <meta property="og:description" content="Découvrez nos services : développement d'applications mobiles, création de sites web, solutions e-commerce et logiciels sur mesure au Mali.">
+    <meta property="og:image" content="https://www.2katech.com/images/services-og.jpg">
+    <meta property="og:url" content="https://www.2katech.com/services">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_ML">
+    <meta property="og:site_name" content="2katech Mali">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nos Services - 2katech Mali">
+    <meta name="twitter:description" content="Applications mobiles, sites web, e-commerce - Solutions digitales sur mesure au Mali">
+    <meta name="twitter:image" content="https://www.2katech.ml/images/services-twitter.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.2katech.ml/services">
+    
+    <!-- Breadcrumb structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.2katech.com"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://www.2katech.com/services"
+            }
+        ]
+    }
+    </script>
+    
+    <!-- Service Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Développement d'applications",
+        "provider": {
+            "@type": "Organization",
+            "name": "2katech",
+            "url": "https://www.2katech.com"
+        },
+        "areaServed": {
+            "@type": "Country",
+            "name": "Mali"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services de développement",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Développement d'applications mobiles"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Création de sites web"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Solutions e-commerce"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+    <title>Nos Services | Combien coute un site web ou une application mobile au Mali</title>
+
+    <!-- CSS -->
+    <link rel="preload" href="css/main.css" as="style">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.png" alt="2KA Tech Logo">
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="contact.php" class="btn-contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section d'introduction -->
+        <section class="services-hero">
+            <div class="container">
+                <div class="services-hero-content">
+                    <h1 class="fade-in">Votre succès digital commence ici</h1>
+                    <p class="fade-in-delay">
+                        Depuis Bamako, nous accompagnons les entreprises africaines dans leur transformation digitale avec des solutions adaptées, performantes et accessibles.
+                    </p>
+                    <div class="hero-stats fade-in-delay-2">
+                        <div class="hero-stat">
+                            <span class="stat-value">15+</span>
+                            <span class="stat-label">Clients satisfaits</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-value">99%</span>
+                            <span class="stat-label">Projets réussis</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-value">24/7</span>
+                            <span class="stat-label">Support local</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Création de sites web -->
+        <section class="services-grid-section" id="sites-web">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Votre présence en ligne</span>
+                    <h2 class="section-title">Sites Web <span class="highlight">Performants</span></h2>
+                    <p class="section-subtitle">Des solutions adaptées à chaque étape de votre croissance digitale</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Site Vitrine -->
+                    <div class="service-card">
+                        <div class="service-card-badge">
+                            <span class="badge popular"><i class="fas fa-star"></i> Certifié votre entreprises</span>
+                        </div>
+                        <div class="service-card-header">
+                            <div class="service-icon-wrapper">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <h3>Sites Vitrines & Présence</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités incluses</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Design responsive (mobile-first)</li>
+                                    <li><i class="fas fa-check"></i> Hébergement 1 an offert</li>
+                                    <li><i class="fas fa-check"></i> Site Web sécurisé https</li>
+                                    <li><i class="fas fa-check"></i> Nom de Domaine 1 an offert</li>
+                                    <li><i class="fas fa-check"></i> Optimisation SEO de base</li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                            <div class="service-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount">225.000 Fcfa</span>
+                            </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je suis intéressé par un site vitrine." class="btn-service whatsapp-btn" target="_blank">
+                                 Discuter sur WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- E-commerce -->
+                    <div class="service-card featured">
+                        <div class="service-card-badge">
+                            <span class="badge bestseller"><i class="fas fa-chart-line"></i> Boosté vos ventes</span>
+                        </div>
+                        <div class="service-card-header">
+                            <div class="service-icon-wrapper">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <h3>Boutiques en Ligne</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités clés</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Design responsive (mobile-first)</li>
+                                    <li><i class="fas fa-check"></i> Paiements sécurisés (Wave,Orage Money)</li>
+                                    <li><i class="fas fa-check"></i> Hébergement & Domaine 1 an offert</li>
+                                    <li><i class="fas fa-check"></i> Gestion des commandes & livraisons</li>
+                                    <li><i class="fas fa-check"></i> Statistiques de vente</li>
+                                    <li><i class="fas fa-check"></i> Support technique 1 mois</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                           <div class="service-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount"> 490.000 Fcfa</span>
+                            </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je veux créer une boutique en ligne." class="btn-service whatsapp-btn" target="_blank">
+                                 Parler de mon projet
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Plateformes sur mesure -->
+                    <div class="service-card">
+                        <div class="service-card-badge">
+                            <span class="badge trending"><i class="fas fa-bolt"></i> Solution avancée</span>
+                        </div>
+                        <div class="service-card-header">
+                            <div class="service-icon-wrapper">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3>Applications Web</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-check-circle"></i> Avantages principaux</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Systèmes de gestion interne (ERP)</li>
+                                    <li><i class="fas fa-check"></i> Plateformes de réservation</li>
+                                    <li><i class="fas fa-check"></i> Applications SaaS</li>
+                                    <li><i class="fas fa-check"></i> Portails membres/partenaires</li>
+                                    <li><i class="fas fa-check"></i> Marketplaces B2B</li>
+                                    <li><i class="fas fa-check"></i> Solutions de gestion financière</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                            <div class="service-price">
+                                <span class="price-label">Sur devis</span>
+                                <span class="price-amount">Personnalisé</span>
+                            </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je veux créer une app web personnalisée." class="btn-service whatsapp-btn" target="_blank">
+                             Planifier une consultation
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Applications mobiles -->
+        <section class="services-grid-section bg-light" id="applications-mobiles">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Dans la poche de vos clients</span>
+                    <h2 class="section-title">Applications <span class="highlight">Mobiles</span></h2>
+                    <p class="section-subtitle">Soyez présent sur les smartphones de vos clients, partout et à tout moment</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Apps Informatives -->
+                    <div class="service-card">
+                       <div class="service-card-badge">
+                            <span class="badge trending"><i class="fas fa-magic"></i> Innovation</span>
+                        </div>                        
+                        <div class="service-card-header">
+                            <h3>Applications Hors ligne</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités typiques</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Fonctionnement hors ligne</li>
+                                    <li><i class="fas fa-check"></i> Stockage locales des données  </li>
+                                    <li><i class="fas fa-check"></i> jusqu'a 5 ecrans (pages)</li>
+                                    <li><i class="fas fa-check"></i> Livraison du fichier APK</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                             <div class="service-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount">250.000 Fcfa</span>
+                             </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je veux créer une application hors ligne." class="btn-service whatsapp-btn" target="_blank">
+                                 Échanger sur mon concept
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Apps Business -->
+                    <div class="service-card featured">
+                        <div class="service-card-badge">
+                            <span class="badge bestseller"><i class="fas fa-briefcase"></i>business</span>
+                        </div>
+                        <div class="service-card-header">
+                            <h3>Applications E-Commerce</h3>
+                        </div>
+                        <div class="service-card-body">
+                             <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités avancées</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Application cross-platform</li>
+                                    <li><i class="fas fa-check"></i> Système de paiement intégré</li>
+                                    <li><i class="fas fa-check"></i> Géolocalisation</li>
+                                    <li><i class="fas fa-check"></i> Intégration API tierces</li>
+                                    <li><i class="fas fa-check"></i> Publication sur les stores</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                            <div class="service-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount">725.000 Fcfa</span>
+                            </div>                            
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je veux créer une application E-Commerce." class="btn-service whatsapp-btn" target="_blank">
+                                 Optimiser mes processus
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Apps Informatives -->
+                    <div class="service-card">
+                       <div class="service-card-badge">
+                            <span class="badge trending"><i class="fas fa-magic"></i> Innovation</span>
+                        </div>                        
+                        <div class="service-card-header">
+                            <h3>Applications Simple</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités typiques</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Stockage locales des données  </li>
+                                    <li><i class="fas fa-check"></i> jusqu'a 10 ecrans (pages)</li>
+                                    <li><i class="fas fa-check"></i> Livraison du fichier APK et IOS</li>
+                                    <li><i class="fas fa-check"></i> Deploiement sur les stores</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                             <div class="service-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount">450.000 Fcfa</span>
+                             </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je veux créer une application mobile." class="btn-service whatsapp-btn" target="_blank">
+                                 Échanger sur mon concept
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- Section Création Logo -->
+        <section class="services-grid-section" id="logo-flyer">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Soignez votre identités de marque</span>
+                    <h2 class="section-title">Logo & Flyer</h2>
+                    <p class="section-subtitle">Design graphique & Logo</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Logo -->
+                    <div class="service-card">
+                        <div class="service-card-badge">
+                            <span class="badge popular"><i class="fas fa-star"></i> Design sur Mesure</span>
+                        </div>
+                        <div class="service-card-header">
+                            <h3>Création de Logo</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités </h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> 2 Propositions de logo</li>
+                                    <li><i class="fas fa-check"></i> Revisions</li>
+                                    <li><i class="fas fa-check"></i> Logo en couleur noir & blanc</li>
+                                    <li><i class="fas fa-check"></i> Fichier JPG PNG & WEBP</li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                            <div class="service-price">
+                                <span class="price-amount">35.000 Fcfa</span>
+                            </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je suis intéressé par la creation d'un logo." class="btn-service whatsapp-btn" target="_blank">
+                                 Discuter sur WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Logo & Flyer -->
+                    <div class="service-card featured">
+                        <div class="service-card-badge">
+                            <span class="badge popular"><i class="fas fa-star"></i> logo & Flyer</span>
+                        </div>
+                        <div class="service-card-header">
+                            <h3>Création de Logo + Flyer</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités </h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> pack logo </li>
+                                    <li><i class="fas fa-check"></i> pack flyer</li>
+                                    <li><i class="fas fa-check"></i> Fichier JPG PNG & WEBP</li>
+                                    <li><i class="fas fa-check"></i> Fichier PDF & image</li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                            <div class="service-price">
+                                <span class="price-amount">50.000 Fcfa</span>
+                            </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je suis intéressé par la creation d'un logo et d'un flyer." class="btn-service whatsapp-btn" target="_blank">
+                                 Discuter sur WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Flyer -->
+                    <div class="service-card">
+                        <div class="service-card-badge">
+                            <span class="badge bestseller"><i class="fas fa-chart-line"></i> Creation Original</span>
+                        </div>
+                        <div class="service-card-header">
+                            <h3>Création de Flyer</h3>
+                        </div>
+                        <div class="service-card-body">
+                            <div class="service-details">
+                                <h4><i class="fas fa-cogs"></i> Fonctionnalités</h4>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check"></i> Design de Flyer</li>
+                                    <li><i class="fas fa-check"></i> Format prêt a l'impression</li>
+                                    <li><i class="fas fa-check"></i> Revisions</li>
+                                    <li><i class="fas fa-check"></i> Fichier PDF & image</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-card-footer">
+                           <div class="service-price">
+                                <span class="price-amount"> 25.000 Fcfa</span>
+                            </div>
+                            <a href="https://wa.me/22375230294?text=Bonjour! Je veux créer un flyer." class="btn-service whatsapp-btn" target="_blank">
+                                 Parler de mon projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Garanties & Confiance -->
+        <section class="trust-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Pourquoi <span class="highlight">nous choisir</span> ?</h2>
+                    <p class="section-subtitle">Notre engagement pour votre succès digital</p>
+                </div>
+
+                <div class="trust-grid">
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Garantie 12 mois</h3>
+                        <p>Toutes nos réalisations sont garanties 12 mois contre les bugs et problèmes techniques</p>
+                    </div>
+
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Paiement sécurisé</h3>
+                        <p>40% à la commande, 30% à mi-projet, 30% à la livraison. Pas de mauvaises surprises.</p>
+                    </div>
+
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Expert local</h3>
+                        <p>Basés à Bamako, nous comprenons vos besoins et le marché africain</p>
+                    </div>
+
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Support réactif</h3>
+                        <p>Assistance technique par WhatsApp, téléphone ou email</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Appel à l'action finale -->
+        <section class="services-cta-final">
+            <div class="container">
+                <div class="cta-final-content">
+                    <div class="cta-text">
+                        <h2>Prêt à concrétiser votre projet digital ?</h2>
+                        <p class="cta-subtitle">
+                            <i class="fas fa-check"></i> <strong>Pas besoin d'être expert en tech</strong> - nous vous guidons à chaque étape<br>
+                            <i class="fas fa-check"></i> <strong>Pas d'engagement</strong> - la première consultation est gratuite<br>
+                            <i class="fas fa-check"></i> <strong>Transparence totale</strong> - devis détaillé avant tout paiement
+                        </p>
+                        
+                        <div class="cta-assurance">
+                            <p><i class="fas fa-lock"></i> <strong>100% confidentiel</strong> : votre idée est protégée par un accord de confidentialité</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-buttons-final">
+                        <a href="https://wa.me/+22372984753?text=Bonjour 2KA Tech! J'aimerais discuter de mon projet digital." class="btn-cta-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Discuter sur WhatsApp
+                            <small>Réponse sous 2 heure</small>
+                        </a>
+                        
+                        <a href="tel:+22372984753" class="btn-cta-call">
+                            <i class="fas fa-phone-alt"></i> Nous appeler
+                            <small>Lun-Ven, 9h-18h</small>
+                        </a>
+                        
+                        <a href="contact.php" class="btn-cta-devis">
+                            <i class="fas fa-file-alt"></i> Demander un devis détaillé
+                            <small>Sous 48 heures</small>
+                        </a>
+                    </div>
+                    
+                    <div class="cta-contact-info">
+                        <p><i class="fas fa-envelope"></i> <strong>Email rapide</strong> : contact@2katech.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Rencontre sur place</strong> : Bamako, Mali (sur rendez-vous)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <!-- Colonne 1: Logo et description -->
+            <div class="footer-column">
+                <img src="assets/2KATECH.png" alt="2KA Tech Logo" class="footer-logo">
+                <p>Votre agence digitale à Bamako pour la création d'applications mobiles et sites web professionnels.</p>
+            </div>
+            
+            <!-- Colonne 2: Navigation -->
+            <div class="footer-column">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 3: Contact -->
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Bamako, Mali</li>
+                    <li><i class="fas fa-envelope"></i> contact@2katech.com</li>
+                    <li><i class="fas fa-phone"></i> +223 72 98 47 53</li>
+                    <li><i class="fas fa-clock"></i> Lun-Ven: 8h-18h</li>
+                </ul>
+            </div>
+            
+            <!-- Colonne 4: Réseaux sociaux -->
+            <div class="footer-column">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/14TM9mgrqyQ/" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/service/page/0541253412188a5315/" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@kaahdev223?_r=1&_t=ZM-92sgNpz6lIW" class="social-link" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.instagram.com/2katech?igsh=eTZsZHh0eWRjdmZ4" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 2KA Tech. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

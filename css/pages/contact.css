@@ -1,0 +1,601 @@
+/* contact.css */
+
+/* Section principale */
+
+.contact-header-page {
+    background-color: var(--primary-color);
+    padding: 90px 0;
+    width: 100%;
+}
+
+.contact-header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contact-header-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Texte du header */
+.contact-header-text-content {
+    max-width: 800px;
+    margin-bottom: 60px;
+}
+
+.contact-main-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.contact-main-subtitle {
+    font-size: 1.2rem;
+    color: var(--light-gray);
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Boutons circulaires */
+.contact-circle-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.contact-btn-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    width: 180px;
+    transition: transform 0.3s ease;
+}
+
+.contact-btn-circle:hover {
+    transform: translateY(-5px);
+}
+
+.contact-btn-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+}
+
+.contact-btn-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.contact-btn-desc {
+    font-size: 0.9rem;
+    color: var(--light-gray);
+    text-align: center;
+}
+
+/* Couleurs spécifiques pour chaque bouton */
+.contact-btn-call .contact-btn-icon {
+    background-color: #007bff;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.contact-btn-whatsapp .contact-btn-icon {
+    background-color: #25D366;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+
+.contact-btn-email .contact-btn-icon {
+    background-color: #6c757d;
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+.contact-section {
+    background-color: var(--light-gray);
+    color: var(--dark-gray);
+    line-height: 1.6;
+    padding: 40px 20px;
+    min-height: calc(100vh - 160px); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-section .container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 50px 40px;
+}
+
+.contact-form {
+    flex: 1.5;
+    min-width: 400px;
+    background-color: var(--secondary-color);
+    padding: 50px 40px;
+}
+
+.contact-info .logo {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: var(--secondary-color);
+}
+
+.contact-info .logo span {
+    color: var(--light-gray);
+}
+
+.contact-form h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.contact-info h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+.contact-info p,
+.contact-form p {
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.services-list {
+    margin: 25px 0;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact-service-icon {
+    background-color: var(--secondary-color);
+    color: var(--secondary-color);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.contact-details {
+    margin-top: 40px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact-icon {
+    background-color: var(--secondary-color);
+    color: var(--secondary-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.contact-detail h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--secondary-color);
+}
+
+.contact-detail p {
+    margin-bottom: 0;
+    font-size: 14px;
+    color: var(--light-gray);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--dark-gray);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--light-gray);
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    background-color: var(--secondary-color);
+    color: var(--dark-gray);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+ /* Style pour les champs en erreur */
+.error {
+    border-color: #dc3545 !important;
+    background-color: #fff8f8;
+}
+
+/* Style pour les messages d'erreur */
+.error-message {
+    color: #dc3545;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    min-height: 20px;
+}
+
+/* Style pour le message de succès/erreur */
+.message {
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px;
+    display: none;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Style pour l'indicateur de chargement */
+.loading {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent-color);
+}
+
+.message {
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    display: none;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.loading {
+    display: none;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.spinner {
+    border: 4px solid var(--gris-clair);
+    border-top: 4px solid var(--noir);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 10px;
+}
+
+/* FAQ Section */
+.faq-section {
+    padding: 4rem 0;
+    background-color: var(--light-gray);
+}
+
+.faq-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.faq-section .section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.faq-section .section-subtitle {
+    text-align: center;
+    font-size: 1.125rem;
+    color: var(--accent-color);
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    line-height: 1.6;
+}
+
+/* FAQ Grid */
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+    gap: 2rem;
+}
+
+.faq-item {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.faq-item p {
+    color: #4b5563;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .contact-main-title {
+        font-size: 3rem;
+    }
+    
+    .contact-circle-buttons {
+        gap: 30px;
+    }
+    
+    .contact-btn-circle {
+        width: 160px;
+    }
+    
+    .contact-btn-icon {
+        width: 90px;
+        height: 90px;
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+        .contact-header-page {
+        padding: 60px 0;
+    }
+    
+    .contact-main-title {
+        font-size: 2.5rem;
+    }
+    
+    .contact-main-subtitle {
+        font-size: 1.1rem;
+        padding: 0 15px;
+    }
+    
+    .contact-header-text-content {
+        margin-bottom: 40px;
+    }
+    
+    .contact-circle-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    
+    .contact-btn-circle {
+        width: 200px;
+    }
+    
+    .contact-btn-icon {
+        width: 100px;
+        height: 100px;
+        font-size: 2.5rem;
+    }
+    .contact-section .container {
+        flex-direction: column;
+    }
+    
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        min-width: 100%;
+    }
+    
+    .contact-form h1 {
+        font-size: 28px;
+    }
+    
+    .contact-section {
+        padding: 20px 15px;
+    }
+    
+    .contact-info,
+    .contact-form {
+        padding: 30px 20px;
+    }
+    .faq-section {
+        padding: 3rem 0;
+    }
+    
+    .faq-section .section-title {
+        font-size: 2rem;
+    }
+    
+    .faq-section .section-subtitle {
+        font-size: 1rem;
+        padding: 0 1rem;
+    }
+    
+    .faq-grid {
+        gap: 1.5rem;
+    }
+    
+    .faq-item {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    
+    .contact-main-title {
+        font-size: 2rem;
+    }
+    
+    .contact-main-subtitle {
+        font-size: 1rem;
+    }
+    
+    .contact-header-container {
+        padding: 15px;
+    }
+    
+    .contact-btn-circle {
+        width: 180px;
+    }
+    
+    .contact-btn-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 2.2rem;
+    }
+    .service-options {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .service-option {
+        margin-right: 0;
+    }
+    .faq-section {
+        padding: 2rem 0;
+    }
+    
+    .faq-section .container {
+        padding: 0 0.75rem;
+    }
+    
+    .faq-section .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .faq-item h3 {
+        font-size: 1.125rem;
+    }
+    
+    .faq-item p {
+        font-size: 0.9375rem;
+    }
+}
+
+
+
+
+
+/* End of contact.css */
+
+
